@@ -38,5 +38,20 @@ Specializing in **Clean Architecture backends (.NET 8)**, **type-safe modern web
 
 ---
 
+---
+
+### 📊 GitHub Activity & Real-time Stats
+
+<p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=thieuhoang2002&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=thieuhoang2002&layout=compact&theme=tokyonight&hide_border=true&count_private=true" alt="Top Languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thieuhoang2002&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
 ### 💬 Let's Connect
 I'm actively looking for **Full-Time Software Engineer (.NET / TypeScript / Full-Stack)** opportunities and high-impact engineering collaborations. Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/thhoang0903) or [Email](mailto:thieuhoangent@gmail.com)!
