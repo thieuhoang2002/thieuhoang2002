@@ -3,7 +3,7 @@
 **Full-Stack Software Engineer (.NET 8 / C# • TypeScript)** based in Ho Chi Minh City, Vietnam.  
 Specializing in **Clean Architecture backends (.NET 8)**, **type-safe modern web applications (TypeScript / Next.js)**, client-side cryptographic security, and high-efficiency automation pipelines.
 
-**FREELANCER | LANDING PAGE - PORTFOLIO - TOOLS 👉 [T2H OPUS](https://t2hopus.io.vn)**
+***FREELANCER | LANDING PAGE - PORTFOLIO - TOOLS 👉 [T2H OPUS](https://t2hopus.io.vn)***
 
 [Portfolio](https://thhoang.io.vn) • [LinkedIn](https://www.linkedin.com/in/thhoang0903) • [GitHub](https://github.com/thieuhoang2002) • [Email](mailto:thieuhoangent@gmail.com)
 
